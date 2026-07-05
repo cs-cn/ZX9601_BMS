@@ -162,6 +162,6 @@ int32_t main(void)
         app_task_1ms();
         app_handle_rsoc_change(&lastRsoc);
         app_handle_sleep_entry();
-        //IWDT_Refresh();
+        IWDT_Refresh();
     }
 }
