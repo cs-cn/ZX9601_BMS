@@ -159,7 +159,7 @@ int32_t main(void)
 
     while (1)
     {
-        app_task_1ms();
+        //app_task_1ms();
         app_handle_rsoc_change(&lastRsoc);
         app_handle_sleep_entry();
         IWDT_Refresh();
