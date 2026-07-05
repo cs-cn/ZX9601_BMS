@@ -1,0 +1,318 @@
+Dependencies for Project 'ZX9601_BMS', Target 'Project': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\IdeSupport\MDK\startup_cw32l010.s)(0x677F78FB)(--cpu Cortex-M0+ -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include--pd "__UVISION_VERSION SETA 535" --pd "_RTE_ SETA 1" --pd "_RTE_ SETA 1"-o .\output\exe\startup_cw32l010.o --depend .\output\exe\startup_cw32l010.d)
+F (..\Libraries\src\system_cw32l010.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\system_cw32l010.o --omf_browse .\output\exe\system_cw32l010.crf --depend .\output\exe\system_cw32l010.d)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+F (..\USER\src\main.c)(0x6A154653)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\main.o --omf_browse .\output\exe\main.crf --depend .\output\exe\main.d)
+I (..\USER\src\..\inc\main.h)(0x69FE88C5)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\USER\src\..\inc\interrupts_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_uart.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_i2c.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_iwdt.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_systick.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_flash.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_rtc.h)(0x677F78FB)
+I (..\USER\src\..\inc\mcu_config.h)(0x69848CCB)
+I (..\Libraries\inc\cw32l010_lvd.h)(0x69845B90)
+I (..\Libraries\inc\cw32l010_vc.h)(0x6986DC89)
+I (..\USER\src\..\inc\BMS.h)(0x69830762)
+I (D:\Keil5.35\ARM\ARMCC\include\math.h)(0x60252378)
+F (..\USER\src\interrupts_cw32l010.c)(0x6A06DD0F)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\interrupts_cw32l010.o --omf_browse .\output\exe\interrupts_cw32l010.crf --depend .\output\exe\interrupts_cw32l010.d)
+I (..\USER\src\..\inc\main.h)(0x69FE88C5)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\USER\src\..\inc\interrupts_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_uart.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_i2c.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_iwdt.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_systick.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_flash.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_rtc.h)(0x677F78FB)
+I (..\USER\src\..\inc\mcu_config.h)(0x69848CCB)
+I (..\Libraries\inc\cw32l010_lvd.h)(0x69845B90)
+I (..\Libraries\inc\cw32l010_vc.h)(0x6986DC89)
+I (..\USER\src\..\inc\BMS.h)(0x69830762)
+F (..\USER\src\mcu_config.c)(0x6A070577)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\mcu_config.o --omf_browse .\output\exe\mcu_config.crf --depend .\output\exe\mcu_config.d)
+I (..\USER\src\..\inc\main.h)(0x69FE88C5)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\USER\src\..\inc\interrupts_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_uart.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_i2c.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_iwdt.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_systick.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_flash.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_rtc.h)(0x677F78FB)
+I (..\USER\src\..\inc\mcu_config.h)(0x69848CCB)
+I (..\Libraries\inc\cw32l010_lvd.h)(0x69845B90)
+I (..\Libraries\inc\cw32l010_vc.h)(0x6986DC89)
+I (..\USER\src\..\inc\BMS.h)(0x69830762)
+F (..\USER\src\BMS.c)(0x69FE955E)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\bms.o --omf_browse .\output\exe\bms.crf --depend .\output\exe\bms.d)
+I (..\USER\src\..\inc\main.h)(0x69FE88C5)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\USER\src\..\inc\interrupts_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_uart.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_i2c.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_iwdt.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_systick.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_flash.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_rtc.h)(0x677F78FB)
+I (..\USER\src\..\inc\mcu_config.h)(0x69848CCB)
+I (..\Libraries\inc\cw32l010_lvd.h)(0x69845B90)
+I (..\Libraries\inc\cw32l010_vc.h)(0x6986DC89)
+I (..\USER\src\..\inc\BMS.h)(0x69830762)
+F (..\USER\inc\main.h)(0x69FE88C5)()
+F (..\Libraries\src\cw32l010_gpio.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_gpio.o --omf_browse .\output\exe\cw32l010_gpio.crf --depend .\output\exe\cw32l010_gpio.d)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+F (..\Libraries\src\cw32l010_i2c.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_i2c.o --omf_browse .\output\exe\cw32l010_i2c.crf --depend .\output\exe\cw32l010_i2c.d)
+I (..\Libraries\inc\cw32l010_i2c.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+F (..\Libraries\src\cw32l010_sysctrl.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_sysctrl.o --omf_browse .\output\exe\cw32l010_sysctrl.crf --depend .\output\exe\cw32l010_sysctrl.d)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+F (..\Libraries\src\cw32l010_uart.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_uart.o --omf_browse .\output\exe\cw32l010_uart.crf --depend .\output\exe\cw32l010_uart.d)
+I (..\Libraries\inc\cw32l010_uart.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+F (..\Libraries\src\cw32l010_iwdt.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_iwdt.o --omf_browse .\output\exe\cw32l010_iwdt.crf --depend .\output\exe\cw32l010_iwdt.d)
+I (..\Libraries\inc\cw32l010_iwdt.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+F (..\Libraries\src\cw32l010_adc.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_adc.o --omf_browse .\output\exe\cw32l010_adc.crf --depend .\output\exe\cw32l010_adc.d)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+F (..\Libraries\src\cw32l010_crc.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_crc.o --omf_browse .\output\exe\cw32l010_crc.crf --depend .\output\exe\cw32l010_crc.d)
+I (..\Libraries\inc\cw32l010_crc.h)(0x677F78FB)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+F (..\Libraries\src\cw32l010_systick.c)(0x69E72BF5)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_systick.o --omf_browse .\output\exe\cw32l010_systick.crf --depend .\output\exe\cw32l010_systick.d)
+I (..\Libraries\inc\cw32l010_systick.h)(0x677F78FB)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\USER\inc\main.h)(0x69FE88C5)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\USER\inc\interrupts_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_uart.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_i2c.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_gpio.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_iwdt.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_flash.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_rtc.h)(0x677F78FB)
+I (..\USER\inc\mcu_config.h)(0x69848CCB)
+I (..\Libraries\inc\cw32l010_lvd.h)(0x69845B90)
+I (..\Libraries\inc\cw32l010_vc.h)(0x6986DC89)
+I (..\USER\inc\BMS.h)(0x69830762)
+F (..\Libraries\src\cw32l010_flash.c)(0x69E0B900)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_flash.o --omf_browse .\output\exe\cw32l010_flash.crf --depend .\output\exe\cw32l010_flash.d)
+I (..\Libraries\inc\cw32l010_flash.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+F (..\Libraries\src\cw32l010_rtc.c)(0x69E1D1A5)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_rtc.o --omf_browse .\output\exe\cw32l010_rtc.crf --depend .\output\exe\cw32l010_rtc.d)
+I (..\Libraries\inc\cw32l010_rtc.h)(0x677F78FB)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+F (..\Libraries\src\cw32l010_lvd.c)(0x677F78FB)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_lvd.o --omf_browse .\output\exe\cw32l010_lvd.crf --depend .\output\exe\cw32l010_lvd.d)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\cw32l010_lvd.h)(0x69845B90)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+F (..\Libraries\src\cw32l010_vc.c)(0x6986DC8A)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\IdeSupport\MDK -I ..\Libraries\inc -I ..\USER\inc-I.\RTE\_Project-ID:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include-ID:\Keil5.35\WHXY\CW32L010_DFP\1.0.1\Device\Include-D__UVISION_VERSION="535" -D_RTE_ -D_RTE_-o .\output\exe\cw32l010_vc.o --omf_browse .\output\exe\cw32l010_vc.crf --depend .\output\exe\cw32l010_vc.d)
+I (..\Libraries\inc\cw32l010.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (D:\Keil5.35\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h)(0x60D3E8E2)
+I (..\Libraries\inc\cw32l010_vc.h)(0x6986DC89)
+I (..\Libraries\inc\system_cw32l010.h)(0x677F78FB)
+I (..\Libraries\inc\base_types.h)(0x677F78FB)
+I (D:\Keil5.35\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\Keil5.35\ARM\ARMCC\include\string.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil5.35\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Libraries\inc\cw32l010_adc.h)(0x677F78FB)
+I (..\Libraries\inc\cw32l010_sysctrl.h)(0x677F78FB)
+F (..\readme.txt)(0x677F78FB)()

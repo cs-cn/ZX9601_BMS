@@ -1,0 +1,30 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "all.h": "c",
+        "user_init.h": "c",
+        "device.h": "c",
+        "user_setting.h": "c",
+        "user_sys.h": "c",
+        "public.h": "c",
+        "user_drive.h": "c",
+        "config.h": "c",
+        "user_self_insertion.h": "c",
+        "protect.h": "c",
+        "user_pd_dpdm.h": "c",
+        "user_protect.h": "c",
+        "user_temp.h": "c",
+        "user_pdo_set.h": "c",
+        "afcp_api.h": "c",
+        "user_middleware_api.h": "c",
+        "settings_app.h": "c",
+        "iics_app.h": "c",
+        "user_capacity.h": "c",
+        "user_dpdm_uart.h": "c",
+        "sc2016_isr.h": "c",
+        "power_allocation.h": "c",
+        "other.h": "c",
+        "user_dpdm_iics.h": "c"
+    },
+    "files.encoding": "utf8"
+}

@@ -1,0 +1,14 @@
+# 忽略 Keil 编译输出
+**/MDK-ARM/
+**/Objects/
+**/Listings/
+
+# Keil 构建产物
+*.axf
+*.hex
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
